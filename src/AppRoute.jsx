@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-function App() {
+function AppRoute() {
   const [count, setCount] = useState(0);
 
   return (
@@ -13,4 +13,4 @@ function App() {
   );
 }
 
-export default App;
+export default AppRoute;
